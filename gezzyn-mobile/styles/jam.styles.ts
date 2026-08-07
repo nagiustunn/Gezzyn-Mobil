@@ -1,0 +1,188 @@
+import { StyleSheet } from 'react-native';
+
+export const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    backgroundColor: '#0F0B1E',
+  },
+  topNavbar: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    paddingHorizontal: 16,
+    paddingVertical: 12,
+    backgroundColor: '#18132E',
+    borderBottomWidth: 1,
+    borderBottomColor: '#2E2650',
+  },
+  backBtn: {
+    width: 36,
+    height: 36,
+    borderRadius: 10,
+    backgroundColor: '#251D42',
+    alignItems: 'center',
+    justifyContent: 'center',
+    marginRight: 10,
+  },
+  titleArea: {
+    flex: 1,
+  },
+  sessionBadge: {
+    fontSize: 9,
+    fontWeight: '800',
+    color: '#FFD166',
+    letterSpacing: 0.8,
+  },
+  tripTitle: {
+    fontSize: 16,
+    fontWeight: '700',
+    color: '#FFFFFF',
+  },
+  connectionBadge: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 6,
+    paddingHorizontal: 10,
+    paddingVertical: 5,
+    borderRadius: 12,
+  },
+  connectedBg: {
+    backgroundColor: 'rgba(19, 115, 51, 0.2)',
+  },
+  disconnectedBg: {
+    backgroundColor: '#251D42',
+  },
+  statusDot: {
+    width: 8,
+    height: 8,
+    borderRadius: 4,
+  },
+  connectedDot: {
+    backgroundColor: '#34A853',
+  },
+  disconnectedDot: {
+    backgroundColor: '#8A82A5',
+  },
+  connectionText: {
+    fontSize: 11,
+    fontWeight: '700',
+    color: '#FFFFFF',
+  },
+  feedArea: {
+    flex: 1,
+  },
+  feedContent: {
+    padding: 16,
+    gap: 12,
+  },
+  emptyState: {
+    alignItems: 'center',
+    paddingVertical: 60,
+  },
+  emptyStateTitle: {
+    fontSize: 16,
+    fontWeight: '700',
+    color: '#FFFFFF',
+    marginTop: 10,
+    marginBottom: 4,
+  },
+  emptyStateSubtitle: {
+    fontSize: 13,
+    color: '#A096C0',
+    textAlign: 'center',
+  },
+  systemMessage: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 6,
+    backgroundColor: '#251D42',
+    paddingHorizontal: 12,
+    paddingVertical: 8,
+    borderRadius: 10,
+    alignSelf: 'center',
+  },
+  systemText: {
+    fontSize: 12,
+    color: '#D0C8E8',
+    fontWeight: '600',
+  },
+  userMessageRow: {
+    flexDirection: 'row',
+    alignItems: 'flex-start',
+    gap: 10,
+  },
+  avatar: {
+    width: 32,
+    height: 32,
+    borderRadius: 16,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  avatarText: {
+    color: '#FFFFFF',
+    fontSize: 12,
+    fontWeight: '700',
+  },
+  messageBubble: {
+    backgroundColor: '#18132E',
+    borderWidth: 1,
+    borderColor: '#2E2650',
+    borderRadius: 14,
+    borderTopLeftRadius: 2,
+    padding: 12,
+    maxWidth: '80%',
+  },
+  senderName: {
+    fontSize: 11,
+    fontWeight: '700',
+    color: '#7B5EA7',
+    marginBottom: 2,
+  },
+  messageContent: {
+    fontSize: 14,
+    color: '#FFFFFF',
+  },
+  messageTime: {
+    fontSize: 9,
+    color: '#8A82A5',
+    alignSelf: 'flex-end',
+    marginTop: 4,
+  },
+  typingText: {
+    fontSize: 12,
+    fontStyle: 'italic',
+    color: '#A096C0',
+    marginTop: 4,
+  },
+  bottomBar: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 10,
+    paddingHorizontal: 16,
+    paddingVertical: 12,
+    backgroundColor: '#18132E',
+    borderTopWidth: 1,
+    borderTopColor: '#2E2650',
+  },
+  messageInput: {
+    flex: 1,
+    height: 44,
+    backgroundColor: '#110C24',
+    borderWidth: 1,
+    borderColor: '#2E2650',
+    borderRadius: 22,
+    paddingHorizontal: 16,
+    color: '#FFFFFF',
+    fontSize: 14,
+  },
+  sendBtn: {
+    width: 44,
+    height: 44,
+    borderRadius: 22,
+    backgroundColor: '#7B5EA7',
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  disabledSendBtn: {
+    opacity: 0.5,
+  },
+});
